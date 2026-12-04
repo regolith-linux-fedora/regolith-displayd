@@ -23,7 +23,7 @@ BuildRequires:  dbus-daemon
 Requires:       dejavu-sans-fonts
 Requires:       kanshi
 Requires:       procps-ng
-Recommends:     gnome-control-center
+Suggests:       gnome-control-center
 
 %description
 gnome-control-center display panel and sway
